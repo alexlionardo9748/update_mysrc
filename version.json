@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.8",
   "download_url": "https://raw.githubusercontent.com/alexlionardo9748/update_mysrc/main/LUFFY.exe",
   "release_notes": "added automatic update check and self-update",
   "checksum": "0e4401ccb6e7d7cba855deb50abc878f3c591be09cba05da351eed5143b01f59"
